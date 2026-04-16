@@ -11,4 +11,10 @@ add_subdirectory(vendor/glfw-3.4)
 add_executable(MemoGameLib ${SOURCES})
 
 target_include_directories(MemoGameLib PRIVATE "include")
-target_link_libraries(MemoGameLib glfw)
+target_link_libraries(MemoGameLib PRIVATE glfw)
+
+add_subdirectory(vendor/glad)
+target_link_libraries(MemoGameLib PRIVATE glad)
+
+add_subdirectory(vendor/glm)
+target_link_libraries(MemoGameLib PRIVATE glm::glm)

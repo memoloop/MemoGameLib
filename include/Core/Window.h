@@ -1,5 +1,5 @@
 #pragma once
-#include <GLFW/glfw3.h>
+#include <MGL.h>
 #include <Core/WindowOptions.h>
 
 class Window
@@ -11,7 +11,11 @@ public:
 	GLFWwindow* getHandle() const;
 	void pollEvents() const;
 	bool isClosed() const;
+	void swapBuffers(bool vsync = false) const;
 
 private:
 	GLFWwindow* m_handle;
+	GLFWmonitor* m_monitor;
+
+	void getVideoModeSize(int& width, int& height) const;
 };
