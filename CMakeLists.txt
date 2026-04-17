@@ -18,3 +18,7 @@ target_link_libraries(MemoGameLib PRIVATE glad)
 
 add_subdirectory(vendor/glm)
 target_link_libraries(MemoGameLib PRIVATE glm::glm)
+
+set_target_properties(MemoGameLib PROPERTIES
+    VS_DEBUGGER_WORKING_DIRECTORY ${CMAKE_SOURCE_DIR}
+)

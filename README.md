@@ -13,7 +13,7 @@ Providing a simple and easy-to-use API for game development.
 This library is still in development and may contain bugs or incomplete features. Use it at your own risk. Contributions are welcome!
 
 ## License
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE.txt) file for details.
 
 # External Links
 - [GLFW](https://www.glfw.org/) - A library for creating windows and handling input
